@@ -49,6 +49,34 @@ const projects_data = [
         "desc": "Modern Job Portal Website",
         "skills": ["HTML", "CSS", "JS"]
     },
+    {
+        "website_url": "https://9598naimshaikh.github.io/random-profile-generator/",
+        "image_url": "/images/project7.png",
+        "name": "Profile Generator",
+        "desc": "Random Profile Generator website",
+        "skills": ["React.js", "Tailwind CSS", "JS"]
+    },
+    {
+        "website_url": "https://9598naimshaikh.github.io/react-gallery-app/",
+        "image_url": "/images/project8.png",
+        "name": "PicsHub Website",
+        "desc": "Image Gallery PicsHub Website",
+        "skills": ["React.js", "Tailwind CSS", "JS"]
+    },
+    {
+        "website_url": "https://9598naimshaikh.github.io/react-notes-app/",
+        "image_url": "/images/project9.png",
+        "name": "Notes App",
+        "desc": "React Notes app website",
+        "skills": ["React.js", "Tailwind CSS", "JS"]
+    },
+    {
+        "website_url": "https://9598naimshaikh.github.io/bombay-portfolio/",
+        "image_url": "/images/project10.png",
+        "name": "Dev React.js Concepts",
+        "desc": "UI Design & more using React.js Concepts",
+        "skills": ["React.js", "Tailwind CSS", "JS"]
+    },
 ]
 
 export default function Projects() {
@@ -71,7 +99,7 @@ export default function Projects() {
                 {projects_data.map((data, index) => {
                     return (
                         <div key={index} className="bg-[#262A33] hover:bg-[#323845] hover:scale-101 cursor-pointer duration-300 transition-all p-4 rounded-md">
-                            <a href="https://9598naimshaikh.github.io/Modern-Creative-NajmAI-Website/" target="_blank" className="">
+                            <a href={data.website_url} target="_blank" className="">
                                 <div className="flex items-center justify-between">
                                     <div className="flex items-center gap-4">
                                         <Image src={data.image_url} width={100} height={100} alt="" className="w-40 object-contain" />

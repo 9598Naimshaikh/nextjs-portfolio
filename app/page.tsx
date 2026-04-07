@@ -36,7 +36,7 @@ export default function Home() {
             <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://www.instagram.com/naim_shaikh.ss/" target="_blank" className="text-orange-500"><FaInstagram /></motion.a>
           </div>
 
-          <p className="max-w-xs text-zinc-400 font-medium">Hi, I&apos;m Naeem Shaikh, a creative Web Developer who loves to create modern and stunning websites.</p>
+          <p className="max-w-xs text-zinc-400 font-medium">Hi, I&apos;m Naeem Shaikh, a creative Frontend Web Developer who loves to create modern and stunning websites.</p>
 
         </div>
       </motion.div>
