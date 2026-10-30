@@ -28,20 +28,20 @@ export default function Home() {
         </div>
         <div className="text-center">
           <h1 className="font-bold text-xl">Naeem Shaikh</h1>
-          <p className="text-4xl font-black tracking-normal">Web Developer</p>
+          <p className="text-2xl font-black tracking-normal">Full-Stack Web Developer</p>
           <div className="onlinelinks flex items-center justify-center gap-4 text-xl my-3">
-            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://github.com/9598Naimshaikh" target="_blank" className="text-orange-500"><FaGithub /></motion.a>
-            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://www.linkedin.com/in/naeem-shaikh-9032b5289/" target="_blank" className="text-orange-500"><CiLinkedin /></motion.a>
-            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://x.com/Naim_Shaikh90" target="_blank" className="text-orange-500"><TfiTwitter /></motion.a>
-            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://www.instagram.com/naim_shaikh.ss/" target="_blank" className="text-orange-500"><FaInstagram /></motion.a>
+            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://github.com/9598Naimshaikh" target="_blank" className="text-orange-500 hover:scale-120 transition-all ease-in"><FaGithub /></motion.a>
+            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://www.linkedin.com/in/naeem-shaikh-9032b5289/" target="_blank" className="text-orange-500 hover:scale-120 transition-all ease-in"><CiLinkedin /></motion.a>
+            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://x.com/Naim_Shaikh90" target="_blank" className="text-orange-500 hover:scale-120 transition-all ease-in"><TfiTwitter /></motion.a>
+            <motion.a initial={{ scale: 0 }} animate={{ scale: 1 }} href="https://www.instagram.com/naim_shaikh.ss/" target="_blank" className="text-orange-500 hover:scale-120 transition-all ease-in"><FaInstagram /></motion.a>
           </div>
 
-          <p className="my-4 mb-6 max-w-xs text-zinc-400 font-medium">Hi, I&apos;m Naeem Shaikh, a creative Frontend Web Developer who loves to create modern and stunning websites.</p>
+          <p className="my-4 mb-6 max-w-xs text-zinc-400 font-medium">Hi, I&apos;m Naeem Shaikh, a Full-Stack Web Developer who loves to create modern and scalable websites.</p>
 
           <a
             href="/resume.pdf"
-            download="My_Resume.pdf"
-            className="bg-linear-300 to-orange-600 from-orange-400 text-white px-6 py-2 font-medium tracking-wide rounded-lg transition-all hover:scale-110"
+            download="naeem_resume.pdf"
+            className="bg-linear-300 to-orange-600 from-orange-400 text-white px-6 py-2 font-medium tracking-wide rounded-lg"
           >
             Download Resume
           </a>
@@ -56,6 +56,30 @@ export default function Home() {
         transition={{ duration: 0.5 }}
         className="w-full bg-[#1e222b] rounded-md md:p-8 px-4 py-8 space-y-4">
         <h3 className="text-2xl font-bold text-orange-500">Projects</h3>
+
+        <motion.div
+          initial={{ opacity: 0, y: 10, filter: "blur(10px)" }}
+          animate={{ opacity: 1, y: 0, filter: "none" }}
+          transition={{ duration: 0.3 }}
+          className="bg-[#262A33] hover:bg-[#323845] hover:scale-101 cursor-pointer duration-300 transition-all p-4 rounded-md">
+          <a href="https://chat-support-ai-beige.vercel.app/" target="_blank" className="">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-4">
+                <Image src="/images/project0.png" width={100} height={100} alt="" className="w-40 object-contain" />
+                <div className="">
+                  <h3 className="text-md font-bold tracking-normal">ChatSupportAI</h3>
+                  <p className="text-zinc-400 font-medium text-sm tracking-normal">Full Stack Saas Website</p>
+                  <div className="text-[11px] mt-2 font-medium tracking-wide flex flex-wrap items-center gap-2">
+                    <span className="bg-orange-500 py-0.5 px-2 rounded-lg">Next.js</span>
+                    <span className="bg-blue-600 py-0.5 px-2 rounded-lg">React.js</span>
+                    <span className="bg-yellow-500 py-0.5 px-2 rounded-lg">JS</span>
+                  </div>
+                </div>
+              </div>
+              <div className="bg-[#17191f] p-2 rounded-md"><FaArrowRightLong /></div>
+            </div>
+          </a>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 10, filter: "blur(10px)" }}

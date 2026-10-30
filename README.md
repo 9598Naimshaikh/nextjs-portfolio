@@ -1,36 +1,151 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 👋 Naeem Shaikh — Personal Portfolio
 
-## Getting Started
+<p align="center">
+  <a href="https://nextjs-portfolio-xi-silk.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/9598Naimshaikh/nextjs-portfolio">
+    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
 
-First, run the development server:
+<p align="center">
+  A modern personal portfolio built to showcase my projects, technical skills, development experience, and journey as a Frontend Web Developer.
+</p>
+
+---
+
+## 🌐 Live Preview
+
+🔗 **Portfolio:** https://nextjs-portfolio-xi-silk.vercel.app/
+
+## 📌 About The Project
+
+This is my personal portfolio website, designed and developed to present my work, skills, and experience in web development.
+
+The portfolio gives visitors an overview of who I am, the technologies I work with, the projects I have built, and how to connect with me.
+
+My goal was to create a clean, modern, and user-friendly portfolio that represents my journey as a developer.
+
+## ✨ Features
+
+- 👨‍💻 **Personal Introduction** — A short introduction about me and my development interests.
+- 🚀 **Projects Showcase** — Explore some of my web development projects.
+- 💼 **Experience Section** — Highlights my collaborative web development experience.
+- 🛠️ **Skills & Tools** — Displays my technical skills and development tools.
+- 📄 **Resume Access** — Visitors can access and download my resume.
+- 📬 **Contact Section** — Makes it easier to connect with me.
+- 📱 **Responsive Design** — Designed for a smooth experience across different screen sizes.
+- 🎨 **Modern UI** — Clean interface with animations and visual elements.
+
+## 🧰 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework |
+| React 19 | User interface |
+| TypeScript | Type-safe development |
+| Tailwind CSS 4 | Styling and responsive layouts |
+| Motion | Animations |
+| Lucide React | Icons |
+| React Icons | Icon library |
+| Vercel | Deployment |
+
+## 📂 Project Structure
+
+```text
+nextjs-portfolio/
+│
+├── app/                  # Application pages and layouts
+├── public/               # Static assets and images
+├── .gitignore
+├── eslint.config.mjs     # ESLint configuration
+├── next.config.ts        # Next.js configuration
+├── package.json          # Project dependencies and scripts
+├── package-lock.json
+├── postcss.config.mjs
+└── tsconfig.json         # TypeScript configuration
+```
+
+## ⚙️ Run Locally
+
+Follow these steps to run the project on your computer.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/9598Naimshaikh/nextjs-portfolio.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd nextjs-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**5. Open in your browser**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Build for Production
 
-## Learn More
+To create a production build:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To start the production server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+## 👨‍💻 About Me
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Hi! I'm **Naeem Shaikh**, a Computer Science student and Frontend Web Developer from Mumbai, India.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+I enjoy building modern, responsive, and user-friendly web applications. I continuously explore new technologies, improve my development skills, and work on practical projects.
+
+### 💡 Technical Skills
+
+- **Frontend:** HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
+- **Programming:** Python
+- **Tools:** Git, GitHub, VS Code
+- **Other:** Linux
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/9598Naimshaikh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/naeem-shaikh-9032b5289/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nn9412466@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+  <br />
+  <b>Designed & Developed by Naeem Shaikh</b>
+</p>

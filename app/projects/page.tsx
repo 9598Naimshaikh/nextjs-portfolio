@@ -8,6 +8,13 @@ import { motion } from "motion/react";
 
 const projects_data = [
     {
+        "website_url": "https://chat-support-ai-beige.vercel.app/",
+        "image_url": "/images/project0.png",
+        "name": "ChatSupportAI",
+        "desc": "Full Stack Saas Website",
+        "skills": ["Next.js", "React", "JS"]
+    },
+    {
         "website_url": "https://9598naimshaikh.github.io/Modern-Creative-NajmAI-Website/",
         "image_url": "/images/project1.png",
         "name": "Najm AI",
