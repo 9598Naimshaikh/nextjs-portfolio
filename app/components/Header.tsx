@@ -8,6 +8,7 @@ import {
   Code2,
   Mail,
 } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 const navItems = [
   { name: "Home", href: "/", icon: Home },
@@ -18,6 +19,7 @@ const navItems = [
 ];
 
 export default function Header() {
+  const path_name = usePathname();
   return (
     <motion.header
     initial={{opacity: 0, y:20}} 
@@ -31,7 +33,7 @@ export default function Header() {
               <li key={item.name}>
                 <Link
                   href={item.href}
-                  className="flex flex-col items-center hover:scale-115 gap-1 text-xs font-medium text-gray-300 transition-all ease-in hover:text-orange-500"
+                  className={`flex flex-col items-center hover:scale-115 gap-1 text-xs font-medium text-gray-300 transition-all ease-in hover:text-orange-500 ${item.href === path_name ? "border-b-4 border-orange-500 transition-all duration-200" : ""}`}
                 >
                   <item.icon size={16} />
                   <span>{item.name}</span>
